@@ -6,7 +6,7 @@ public class CalculatorTests
     public void Add_ShouldReturnCorrectSum()
     {
         // Arrange
-        var calculator = new Calculator();
+        Calculator<int> calculator = new();
 
         // Act
         var result = calculator.Add(2, 3);
