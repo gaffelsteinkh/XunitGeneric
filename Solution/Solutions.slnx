@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GenericApp.Tests/GenericApp.Tests.csproj" />
+  <Project Path="GenericApp/GenericApp.csproj" />
+</Solution>
